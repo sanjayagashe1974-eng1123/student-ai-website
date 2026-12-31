@@ -5,120 +5,120 @@
     {
       "date": "2027-01-01",
       "time": "04:00",
-      "subject": "Revision Marathon",
-      "topic": "Sets + Laws of Motion Revision",
-      "videoTitle": "Revision Marathon Class 9th | Sets + Laws of Motion | Maharashtra Board",
-      "videoUrl": "https://youtu.be/IwykWfyAoxE",
+      "subject": "Science",
+      "topic": "Chapter 1: Laws of Motion",
+      "videoTitle": "Laws of Motion Class 9th One Shot | Science Chapter 1 | Maharashtra Board",
+      "videoUrl": "https://youtu.be/Sz_1yZjHBxk",
       "questions": [
         {
-          "q": "A = {1,2,3,4}, B = {3,4,5,6} ho to A n B kya hoga?",
+          "q": "Ghar se school jaakar wapas aane par displacement?",
           "options": [
-            "{1,2,5,6}",
-            "{3,4}",
-            "{1,2,3,4,5,6}",
-            "{ }"
+            "Dono taraf ki doori",
+            "0",
+            "Sirf jaane ki doori",
+            "Distance ka aadha"
           ],
           "answer": 1,
-          "explanation": "Intersection me sirf common elements {3,4} aate hain."
+          "explanation": "Shuru aur aakhir ka bindu ek hi hai, isliye displacement 0."
         },
         {
-          "q": "n(A)=10, n(B)=8, n(A n B)=3 ho to n(A U B) = ?",
+          "q": "Velocity ka formula kya hai?",
           "options": [
-            "21",
-            "18",
-            "15",
-            "11"
+            "Distance/time",
+            "Displacement/time",
+            "Time/distance",
+            "Mass x velocity"
+          ],
+          "answer": 1,
+          "explanation": "Velocity = displacement / time, disha ke saath."
+        },
+        {
+          "q": "u=0, v=20 m/s, t=5 s, acceleration = ?",
+          "options": [
+            "100 m/s²",
+            "4 m/s²",
+            "0.25 m/s²",
+            "15 m/s²"
+          ],
+          "answer": 1,
+          "explanation": "a = (v-u)/t = 20/5 = 4 m/s²."
+        },
+        {
+          "q": "Samay (t) na diya ho to kaunsa samikaran lagega?",
+          "options": [
+            "v = u + at",
+            "s = ut + (1/2)at²",
+            "v² = u² + 2as",
+            "a = (v-u)/t"
           ],
           "answer": 2,
-          "explanation": "10 + 8 - 3 = 15."
+          "explanation": "Teesre samikaran me t nahi hota."
         },
         {
-          "q": "3 elements wale set ke total subsets kitne?",
+          "q": "Train u=10, a=2, t=5 s, v = ?",
           "options": [
-            "6",
-            "8",
-            "9",
-            "3"
-          ],
-          "answer": 1,
-          "explanation": "2 ki power 3 = 8 subsets."
-        },
-        {
-          "q": "Kaunsa set empty set hai?",
-          "options": [
-            "{0}",
-            "{ }",
-            "{x | x even number}",
-            "{1}"
-          ],
-          "answer": 1,
-          "explanation": "{ } me koi element nahi, {0} me 0 ek element hai."
-        },
-        {
-          "q": "Class 50, cricket 30, football 25, dono 10. Koi khel nahi khelne wale?",
-          "options": [
-            "10",
-            "15",
-            "5",
-            "0"
-          ],
-          "answer": 2,
-          "explanation": "30+25-10=45, 50-45=5."
-        },
-        {
-          "q": "u=0, a=2 m/s², t=10 s ho to v = ?",
-          "options": [
-            "10 m/s",
             "20 m/s",
-            "5 m/s",
-            "40 m/s"
+            "50 m/s",
+            "12 m/s",
+            "100 m/s"
           ],
-          "answer": 1,
-          "explanation": "v = u + at = 0 + 2x10 = 20 m/s."
+          "answer": 0,
+          "explanation": "v = u + at = 10 + 2x5 = 20 m/s."
         },
         {
-          "q": "Momentum ka formula kya hai?",
+          "q": "Bus achanak chalne par hum peeche kyun girte hain?",
           "options": [
-            "p = m/a",
-            "p = m x v",
-            "p = F x t²",
-            "p = v/m"
+            "Gravity",
+            "Inertia",
+            "Friction",
+            "Momentum"
           ],
           "answer": 1,
-          "explanation": "Momentum p = mass x velocity."
+          "explanation": "Shareer ruke rehne ki halat badalna nahi chahta - inertia."
         },
         {
-          "q": "5 kg vastu, a = 4 m/s², Force = ?",
+          "q": "10 kg vastu, a=2 m/s², Force = ?",
           "options": [
-            "9 N",
-            "1.25 N",
+            "5 N",
+            "12 N",
             "20 N",
-            "40 N"
+            "100 N"
           ],
           "answer": 2,
-          "explanation": "F = ma = 5 x 4 = 20 N."
+          "explanation": "F = ma = 10 x 2 = 20 N."
         },
         {
-          "q": "Newton ka pehla niyam kis par hai?",
+          "q": "Rocket kis niyam par kaam karta hai?",
           "options": [
-            "Momentum",
-            "Inertia",
-            "Gravity",
-            "Energy"
+            "Pehla niyam",
+            "Dusra niyam",
+            "Teesra niyam",
+            "Gravity niyam"
+          ],
+          "answer": 2,
+          "explanation": "Gas neeche (action), rocket upar (reaction) - teesra niyam."
+        },
+        {
+          "q": "2 kg ball, v=10 m/s, momentum = ?",
+          "options": [
+            "5 kg m/s",
+            "20 kg m/s",
+            "12 kg m/s",
+            "0.2 kg m/s"
           ],
           "answer": 1,
-          "explanation": "Pehla niyam inertia (jadatva) batata hai."
+          "explanation": "p = mv = 2 x 10 = 20 kg m/s."
         },
         {
-          "q": "Ball 2 second me giri, g=10 m/s², unchai = ?",
+          "q": "Ball u=20 m/s upar feki, g=10, zyada se zyada unchai?",
           "options": [
+            "40 m",
             "10 m",
             "20 m",
-            "40 m",
-            "5 m"
+            "200 m"
           ],
-          "answer": 1,
-          "explanation": "s = (1/2)gt² = 0.5 x 10 x 4 = 20 m."
+          "answer": 2,
+          "explanation": "0 = 400 - 2x10xh, h = 20 m."
         }
       ]
     },
@@ -245,120 +245,120 @@
     {
       "date": "2027-01-01",
       "time": "10:00",
-      "subject": "Science",
-      "topic": "Chapter 1: Laws of Motion",
-      "videoTitle": "Laws of Motion Class 9th One Shot | Science Chapter 1 | Maharashtra Board",
-      "videoUrl": "https://youtu.be/Sz_1yZjHBxk",
+      "subject": "Revision Marathon",
+      "topic": "Sets + Laws of Motion Revision",
+      "videoTitle": "Revision Marathon Class 9th | Sets + Laws of Motion | Maharashtra Board",
+      "videoUrl": "https://youtu.be/IwykWfyAoxE",
       "questions": [
         {
-          "q": "Ghar se school jaakar wapas aane par displacement?",
+          "q": "A = {1,2,3,4}, B = {3,4,5,6} ho to A n B kya hoga?",
           "options": [
-            "Dono taraf ki doori",
-            "0",
-            "Sirf jaane ki doori",
-            "Distance ka aadha"
+            "{1,2,5,6}",
+            "{3,4}",
+            "{1,2,3,4,5,6}",
+            "{ }"
           ],
           "answer": 1,
-          "explanation": "Shuru aur aakhir ka bindu ek hi hai, isliye displacement 0."
+          "explanation": "Intersection me sirf common elements {3,4} aate hain."
         },
         {
-          "q": "Velocity ka formula kya hai?",
+          "q": "n(A)=10, n(B)=8, n(A n B)=3 ho to n(A U B) = ?",
           "options": [
-            "Distance/time",
-            "Displacement/time",
-            "Time/distance",
-            "Mass x velocity"
-          ],
-          "answer": 1,
-          "explanation": "Velocity = displacement / time, disha ke saath."
-        },
-        {
-          "q": "u=0, v=20 m/s, t=5 s, acceleration = ?",
-          "options": [
-            "100 m/s²",
-            "4 m/s²",
-            "0.25 m/s²",
-            "15 m/s²"
-          ],
-          "answer": 1,
-          "explanation": "a = (v-u)/t = 20/5 = 4 m/s²."
-        },
-        {
-          "q": "Samay (t) na diya ho to kaunsa samikaran lagega?",
-          "options": [
-            "v = u + at",
-            "s = ut + (1/2)at²",
-            "v² = u² + 2as",
-            "a = (v-u)/t"
+            "21",
+            "18",
+            "15",
+            "11"
           ],
           "answer": 2,
-          "explanation": "Teesre samikaran me t nahi hota."
+          "explanation": "10 + 8 - 3 = 15."
         },
         {
-          "q": "Train u=10, a=2, t=5 s, v = ?",
+          "q": "3 elements wale set ke total subsets kitne?",
           "options": [
+            "6",
+            "8",
+            "9",
+            "3"
+          ],
+          "answer": 1,
+          "explanation": "2 ki power 3 = 8 subsets."
+        },
+        {
+          "q": "Kaunsa set empty set hai?",
+          "options": [
+            "{0}",
+            "{ }",
+            "{x | x even number}",
+            "{1}"
+          ],
+          "answer": 1,
+          "explanation": "{ } me koi element nahi, {0} me 0 ek element hai."
+        },
+        {
+          "q": "Class 50, cricket 30, football 25, dono 10. Koi khel nahi khelne wale?",
+          "options": [
+            "10",
+            "15",
+            "5",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "30+25-10=45, 50-45=5."
+        },
+        {
+          "q": "u=0, a=2 m/s², t=10 s ho to v = ?",
+          "options": [
+            "10 m/s",
             "20 m/s",
-            "50 m/s",
-            "12 m/s",
-            "100 m/s"
-          ],
-          "answer": 0,
-          "explanation": "v = u + at = 10 + 2x5 = 20 m/s."
-        },
-        {
-          "q": "Bus achanak chalne par hum peeche kyun girte hain?",
-          "options": [
-            "Gravity",
-            "Inertia",
-            "Friction",
-            "Momentum"
+            "5 m/s",
+            "40 m/s"
           ],
           "answer": 1,
-          "explanation": "Shareer ruke rehne ki halat badalna nahi chahta - inertia."
+          "explanation": "v = u + at = 0 + 2x10 = 20 m/s."
         },
         {
-          "q": "10 kg vastu, a=2 m/s², Force = ?",
+          "q": "Momentum ka formula kya hai?",
           "options": [
-            "5 N",
-            "12 N",
+            "p = m/a",
+            "p = m x v",
+            "p = F x t²",
+            "p = v/m"
+          ],
+          "answer": 1,
+          "explanation": "Momentum p = mass x velocity."
+        },
+        {
+          "q": "5 kg vastu, a = 4 m/s², Force = ?",
+          "options": [
+            "9 N",
+            "1.25 N",
             "20 N",
-            "100 N"
+            "40 N"
           ],
           "answer": 2,
-          "explanation": "F = ma = 10 x 2 = 20 N."
+          "explanation": "F = ma = 5 x 4 = 20 N."
         },
         {
-          "q": "Rocket kis niyam par kaam karta hai?",
+          "q": "Newton ka pehla niyam kis par hai?",
           "options": [
-            "Pehla niyam",
-            "Dusra niyam",
-            "Teesra niyam",
-            "Gravity niyam"
-          ],
-          "answer": 2,
-          "explanation": "Gas neeche (action), rocket upar (reaction) - teesra niyam."
-        },
-        {
-          "q": "2 kg ball, v=10 m/s, momentum = ?",
-          "options": [
-            "5 kg m/s",
-            "20 kg m/s",
-            "12 kg m/s",
-            "0.2 kg m/s"
+            "Momentum",
+            "Inertia",
+            "Gravity",
+            "Energy"
           ],
           "answer": 1,
-          "explanation": "p = mv = 2 x 10 = 20 kg m/s."
+          "explanation": "Pehla niyam inertia (jadatva) batata hai."
         },
         {
-          "q": "Ball u=20 m/s upar feki, g=10, zyada se zyada unchai?",
+          "q": "Ball 2 second me giri, g=10 m/s², unchai = ?",
           "options": [
-            "40 m",
             "10 m",
             "20 m",
-            "200 m"
+            "40 m",
+            "5 m"
           ],
-          "answer": 2,
-          "explanation": "0 = 400 - 2x10xh, h = 20 m."
+          "answer": 1,
+          "explanation": "s = (1/2)gt² = 0.5 x 10 x 4 = 20 m."
         }
       ]
     },
