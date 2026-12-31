@@ -1,1 +1,846 @@
-{"channel":"Maharashtra Board Class 9","note":"Har Live video ke baad us video ke topic par AI quiz yahan add hoga. App is file ko padh kar video-wise quiz dikhata hai.","videos":[{"date":"2027-01-01","questions":[{"answer":1,"explanation":"Set well-defined hota hai — har cheez ke baare me saaf pata hona chahiye ki wo set me hai ya nahi.","options":["Koi bhi collection","Well-defined collection, jisme saaf pata ho kaun andar hai","Sirf numbers ka group","Sirf badi cheezon ka group"],"q":"Set kise kehte hain?"},{"answer":1,"explanation":"Intersection me sirf common elements aate hain — 3 aur 4.","options":["{1, 2, 5, 6}","{3, 4}","{1, 2, 3, 4, 5, 6}","∅"],"q":"A = {1, 2, 3, 4}, B = {3, 4, 5, 6}. A ∩ B kya hai?"},{"answer":2,"explanation":"n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 30 + 25 − 10 = 45.","options":["55","65","45","35"],"q":"Ek class me 30 ladke cricket, 25 football aur 10 dono khelte hain. Kul kitne ladke khelte hain?"},{"answer":2,"explanation":"Jis set me koi element nahi hota use empty set kehte hain, symbol ∅ hai.","options":["U","⊆","∅","∈"],"q":"Empty set ka symbol kaun sa hai?"},{"answer":0,"explanation":"A′ me odd numbers {1,3,5,7,9} hain, isliye n(A′) = 10 − 5 = 5.","options":["5","10","4","6"],"q":"Agar U = {1,2,3,4,5,6,7,8,9,10} aur A = {2,4,6,8,10}, to n(A′) kitna hai?"}],"subject":"Maths","topic":"Algebra Chapter 1: Sets","videoTitle":"Sets Class 9th One Shot | Maths Algebra Chapter 1 | Maharashtra Board","videoUrl":"https://www.youtube.com/@MHBoardClass9"},{"date":"2027-01-01","questions":[{"answer":1,"explanation":"Pehla law inertia ka hai — vastu apni sthiti (rest ya motion) badalna nahi chahti.","options":["Force","Inertia (jadatva)","Momentum","Gravity"],"q":"Newton ka pehla law kis par hai?"},{"answer":2,"explanation":"Newton ke dusre law se F = mass × acceleration.","options":["F = m ÷ a","F = m + a","F = m × a","F = a ÷ m"],"q":"Force ka sahi formula kaun sa hai?"},{"answer":0,"explanation":"Momentum p = mass × velocity hota hai.","options":["p = m × v","p = m ÷ v","p = F × t hi sirf","p = m × a"],"q":"Momentum (sanveg) ka formula kya hai?"},{"answer":1,"explanation":"Sharir motion me rehne ki koshish karta hai — ye inertia hai.","options":["Gravity ke karan","Inertia ke karan","Friction ke karan","Hawa ke dabav se"],"q":"Bus achanak rukne par yatri aage ki taraf kyun girte hain?"},{"answer":1,"explanation":"a = F ÷ m = 10 ÷ 2 = 5 m/s².","options":["20 m/s²","5 m/s²","0.2 m/s²","12 m/s²"],"q":"2 kg ki vastu par 10 N force lage to acceleration kitna hoga?"}],"subject":"Science","topic":"Science and Technology Chapter 1: Laws of Motion","videoTitle":"Laws of Motion Class 9th One Shot | Science Chapter 1 | Maharashtra Board","videoUrl":"https://www.youtube.com/@MHBoardClass9"},{"date":"2027-01-01","questions":[{"answer":1,"explanation":"She/He/It ke saath present tense me verb me s/es lagta hai — goes.","options":["She go to school daily.","She goes to school daily.","She going to school daily.","She gone to school daily."],"q":"Choose the correct sentence:"},{"answer":1,"explanation":"Apple vowel sound se shuru hota hai, isliye 'An' lagta hai.","options":["A","An","The a","No article"],"q":"'___ apple a day keeps the doctor away.'"},{"answer":1,"explanation":"Write → Wrote → Written.","options":["Writed","Wrote","Writing","Writes"],"q":"Past tense of 'write' is:"},{"answer":2,"explanation":"Honesty ek bhav ka naam hai — abstract noun.","options":["Quickly","Beautiful","Honesty","Run"],"q":"Which word is a noun?"},{"answer":0,"explanation":"Passive me object (a letter) pehle aata hai aur verb was + written hota hai.","options":["A letter was written by Ram.","A letter is write by Ram.","Ram was written a letter.","A letter wrote Ram."],"q":"Passive voice of 'Ram wrote a letter.' is:"}],"subject":"English","topic":"English Grammar: Tenses and Articles","videoTitle":"English Grammar Class 9th One Shot | Tenses and Articles | Maharashtra Board","videoUrl":"https://www.youtube.com/@MHBoardClass9"},{"date":"2027-01-01","questions":[{"answer":1,"explanation":"Shivaji Maharaj ka janm Shivneri kile par hua tha.","options":["Raigad","Shivneri","Pratapgad","Sinhagad"],"q":"Chhatrapati Shivaji Maharaj ka janm kis kile par hua tha?"},{"answer":2,"explanation":"Godavari Maharashtra ki sabse lambi nadi hai.","options":["Krishna","Bhima","Godavari","Tapti"],"q":"Maharashtra ki sabse lambi nadi kaun si hai?"},{"answer":2,"explanation":"26 January 1950 ko Samvidhan lagu hua — Ganatantra Diwas.","options":["15 August 1947","26 November 1949","26 January 1950","2 October 1947"],"q":"Bharat ka Samvidhan kab lagu hua?"},{"answer":1,"explanation":"Maharashtra me Western Ghats ko Sahyadri kehte hain.","options":["Satpuda","Sahyadri","Aravalli","Vindhya"],"q":"Pashchimi Ghat ko Maharashtra me kya kehte hain?"},{"answer":1,"explanation":"Kali mitti kapas ke liye mashhoor hai, isliye use cotton soil bhi kehte hain.","options":["Chawal","Kapas (cotton)","Chai","Aloo"],"q":"Kali mitti (black soil) kis fasal ke liye sabse achhi mani jati hai?"}],"subject":"History / Geography","topic":"History and Geography: Maharashtra and India Basics","videoTitle":"History Geography Class 9th One Shot | Maharashtra Board","videoUrl":"https://www.youtube.com/@MHBoardClass9"},{"date":"2027-01-01","questions":[{"answer":1,"explanation":"Shala he thikanache naav aahe — Naam.","options":["Sarvanaam","Naam","Visheshan","Kriyaapad"],"q":"'Shala' ha shabd konta prakar aahe?"},{"answer":2,"explanation":"Naamaivaji vapartat te Sarvanaam.","options":["Naam","Visheshan","Sarvanaam","Kriyaavisheshan"],"q":"'Mi, Tu, To' he shabd konta prakar aahet?"},{"answer":1,"explanation":"Phoolaachi mahiti sangte mhanun Visheshan.","options":["Naam","Visheshan","Sarvanaam","Kriyaapad"],"q":"'Sundar phool' madhe 'Sundar' kay aahe?"},{"answer":0,"explanation":"Pustak → Pustake.","options":["Pustake","Pustaka","Pustakan","Pustakach"],"q":"'Pustak' cha anekvachan kay aahe?"},{"answer":1,"explanation":"Aanand cha ulta Dukh.","options":["Harsh","Dukh","Prem","Shaanti"],"q":"'Aanand' cha viruddhaarthi shabd konta?"}],"subject":"Marathi","topic":"Marathi Vyakaran: Naam, Sarvanaam, Visheshan","videoTitle":"Marathi Vyakaran Class 9th One Shot | Maharashtra Board","videoUrl":"https://www.youtube.com/@MHBoardClass9"},{"date":"2027-01-01","questions":[{"answer":1,"explanation":"Kitab poori jati ka bodh karati hai — Jativachak sangya.","options":["Vyaktivachak","Jativachak","Bhavvachak","Samuhvachak"],"q":"'Kitab' kaisi sangya hai?"},{"answer":2,"explanation":"Sangya ke sthan par aane wale shabd Sarvanaam hote hain.","options":["Sangya","Visheshan","Sarvanaam","Kriya"],"q":"'Main, Tum, Vah' kya hain?"},{"answer":1,"explanation":"Gulab ki visheshata batata hai — Visheshan.","options":["Sangya","Visheshan","Kriya","Sarvanaam"],"q":"'Lal gulab' me 'Lal' kya hai?"},{"answer":1,"explanation":"Suraj = Bhanu, Ravi, Surya.","options":["Chand","Bhanu","Taara","Baadal"],"q":"'Suraj' ka paryayvachi shabd kaun sa hai?"},{"answer":1,"explanation":"Naak katna matlab izzat jana.","options":["Naak par chot lagna","Izzat jana","Gussa hona","Bimar hona"],"q":"'Naak katna' muhavare ka arth kya hai?"}],"subject":"Hindi","topic":"Hindi Vyakaran: Sangya, Sarvanaam, Visheshan","videoTitle":"Hindi Vyakaran Class 9th One Shot | Maharashtra Board","videoUrl":"https://www.youtube.com/@MHBoardClass9"}]}
+{
+  "channel": "@MHBoardClass9",
+  "note": "Har Live video ka quiz. videoUrl upload ke baad asal Premiere link se update hoga.",
+  "videos": [
+    {
+      "date": "2027-01-01",
+      "time": "04:00",
+      "subject": "Revision Marathon",
+      "topic": "Sets + Laws of Motion Revision",
+      "videoTitle": "Revision Marathon Class 9th | Sets + Laws of Motion | Maharashtra Board",
+      "videoUrl": "https://youtu.be/zbMYZ_omk3w",
+      "questions": [
+        {
+          "q": "A = {1,2,3,4}, B = {3,4,5,6} ho to A n B kya hoga?",
+          "options": [
+            "{1,2,5,6}",
+            "{3,4}",
+            "{1,2,3,4,5,6}",
+            "{ }"
+          ],
+          "answer": 1,
+          "explanation": "Intersection me sirf common elements {3,4} aate hain."
+        },
+        {
+          "q": "n(A)=10, n(B)=8, n(A n B)=3 ho to n(A U B) = ?",
+          "options": [
+            "21",
+            "18",
+            "15",
+            "11"
+          ],
+          "answer": 2,
+          "explanation": "10 + 8 - 3 = 15."
+        },
+        {
+          "q": "3 elements wale set ke total subsets kitne?",
+          "options": [
+            "6",
+            "8",
+            "9",
+            "3"
+          ],
+          "answer": 1,
+          "explanation": "2 ki power 3 = 8 subsets."
+        },
+        {
+          "q": "Kaunsa set empty set hai?",
+          "options": [
+            "{0}",
+            "{ }",
+            "{x | x even number}",
+            "{1}"
+          ],
+          "answer": 1,
+          "explanation": "{ } me koi element nahi, {0} me 0 ek element hai."
+        },
+        {
+          "q": "Class 50, cricket 30, football 25, dono 10. Koi khel nahi khelne wale?",
+          "options": [
+            "10",
+            "15",
+            "5",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "30+25-10=45, 50-45=5."
+        },
+        {
+          "q": "u=0, a=2 m/s², t=10 s ho to v = ?",
+          "options": [
+            "10 m/s",
+            "20 m/s",
+            "5 m/s",
+            "40 m/s"
+          ],
+          "answer": 1,
+          "explanation": "v = u + at = 0 + 2x10 = 20 m/s."
+        },
+        {
+          "q": "Momentum ka formula kya hai?",
+          "options": [
+            "p = m/a",
+            "p = m x v",
+            "p = F x t²",
+            "p = v/m"
+          ],
+          "answer": 1,
+          "explanation": "Momentum p = mass x velocity."
+        },
+        {
+          "q": "5 kg vastu, a = 4 m/s², Force = ?",
+          "options": [
+            "9 N",
+            "1.25 N",
+            "20 N",
+            "40 N"
+          ],
+          "answer": 2,
+          "explanation": "F = ma = 5 x 4 = 20 N."
+        },
+        {
+          "q": "Newton ka pehla niyam kis par hai?",
+          "options": [
+            "Momentum",
+            "Inertia",
+            "Gravity",
+            "Energy"
+          ],
+          "answer": 1,
+          "explanation": "Pehla niyam inertia (jadatva) batata hai."
+        },
+        {
+          "q": "Ball 2 second me giri, g=10 m/s², unchai = ?",
+          "options": [
+            "10 m",
+            "20 m",
+            "40 m",
+            "5 m"
+          ],
+          "answer": 1,
+          "explanation": "s = (1/2)gt² = 0.5 x 10 x 4 = 20 m."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "07:00",
+      "subject": "Maths Algebra",
+      "topic": "Chapter 1: Sets",
+      "videoTitle": "Sets Class 9th One Shot | Maths Algebra Chapter 1 | Maharashtra Board",
+      "videoUrl": "https://youtu.be/tHpgkYPVUk4",
+      "questions": [
+        {
+          "q": "Kaunsa samuh set hai?",
+          "options": [
+            "Class ke achhe bacche",
+            "Vowels {a,e,i,o,u}",
+            "Lambe ladke",
+            "Swadisht khana"
+          ],
+          "answer": 1,
+          "explanation": "Vowels well-defined hain, baki me 'achha/lamba' tay nahi hai."
+        },
+        {
+          "q": "A = {x | x even, 0 < x < 10} roster form me?",
+          "options": [
+            "{0,2,4,6,8,10}",
+            "{2,4,6,8}",
+            "{2,4,6,8,10}",
+            "{0,2,4,6,8}"
+          ],
+          "answer": 1,
+          "explanation": "0 se badi aur 10 se chhoti even sankhyayen 2,4,6,8 hain."
+        },
+        {
+          "q": "Kaunsa empty set hai?",
+          "options": [
+            "{0}",
+            "{x | x < 5 aur x > 10}",
+            "{1,2}",
+            "{x | x natural number}"
+          ],
+          "answer": 1,
+          "explanation": "5 se chhoti aur 10 se badi koi sankhya nahi hoti."
+        },
+        {
+          "q": "4 elements wale set ke subsets?",
+          "options": [
+            "8",
+            "12",
+            "16",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "2 ki power 4 = 16."
+        },
+        {
+          "q": "A={1,2,3}, B={3,4,5}, A U B = ?",
+          "options": [
+            "{3}",
+            "{1,2,3,4,5}",
+            "{1,2,4,5}",
+            "{1,2,3,3,4,5}"
+          ],
+          "answer": 1,
+          "explanation": "Union me sab elements, common 3 sirf ek baar."
+        },
+        {
+          "q": "A={1,2,3}, B={4,5} ka intersection?",
+          "options": [
+            "{1,2,3,4,5}",
+            "{ }",
+            "{3}",
+            "{4}"
+          ],
+          "answer": 1,
+          "explanation": "Koi common element nahi, ye disjoint sets hain."
+        },
+        {
+          "q": "n(A)=12, n(B)=9, n(A n B)=4, n(A U B)=?",
+          "options": [
+            "25",
+            "17",
+            "21",
+            "13"
+          ],
+          "answer": 1,
+          "explanation": "12 + 9 - 4 = 17."
+        },
+        {
+          "q": "U={1..10}, A={2,4,6,8,10}, A ka complement?",
+          "options": [
+            "{1,3,5,7,9}",
+            "{2,4,6,8,10}",
+            "{ }",
+            "{1,2,3}"
+          ],
+          "answer": 0,
+          "explanation": "U ke jo elements A me nahi hain, wahi complement hai."
+        },
+        {
+          "q": "100 students, chai 60, coffee 50, dono 30. Sirf chai wale?",
+          "options": [
+            "60",
+            "30",
+            "20",
+            "90"
+          ],
+          "answer": 1,
+          "explanation": "60 - 30 = 30 sirf chai peene wale."
+        },
+        {
+          "q": "Har set ka subset kaunsa hota hai?",
+          "options": [
+            "Universal set",
+            "Empty set",
+            "Equal set",
+            "Infinite set"
+          ],
+          "answer": 1,
+          "explanation": "Empty set har set ka subset hota hai."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:00",
+      "subject": "Science",
+      "topic": "Chapter 1: Laws of Motion",
+      "videoTitle": "Laws of Motion Class 9th One Shot | Science Chapter 1 | Maharashtra Board",
+      "videoUrl": "https://youtu.be/-VkTvIuev9c",
+      "questions": [
+        {
+          "q": "Ghar se school jaakar wapas aane par displacement?",
+          "options": [
+            "Dono taraf ki doori",
+            "0",
+            "Sirf jaane ki doori",
+            "Distance ka aadha"
+          ],
+          "answer": 1,
+          "explanation": "Shuru aur aakhir ka bindu ek hi hai, isliye displacement 0."
+        },
+        {
+          "q": "Velocity ka formula kya hai?",
+          "options": [
+            "Distance/time",
+            "Displacement/time",
+            "Time/distance",
+            "Mass x velocity"
+          ],
+          "answer": 1,
+          "explanation": "Velocity = displacement / time, disha ke saath."
+        },
+        {
+          "q": "u=0, v=20 m/s, t=5 s, acceleration = ?",
+          "options": [
+            "100 m/s²",
+            "4 m/s²",
+            "0.25 m/s²",
+            "15 m/s²"
+          ],
+          "answer": 1,
+          "explanation": "a = (v-u)/t = 20/5 = 4 m/s²."
+        },
+        {
+          "q": "Samay (t) na diya ho to kaunsa samikaran lagega?",
+          "options": [
+            "v = u + at",
+            "s = ut + (1/2)at²",
+            "v² = u² + 2as",
+            "a = (v-u)/t"
+          ],
+          "answer": 2,
+          "explanation": "Teesre samikaran me t nahi hota."
+        },
+        {
+          "q": "Train u=10, a=2, t=5 s, v = ?",
+          "options": [
+            "20 m/s",
+            "50 m/s",
+            "12 m/s",
+            "100 m/s"
+          ],
+          "answer": 0,
+          "explanation": "v = u + at = 10 + 2x5 = 20 m/s."
+        },
+        {
+          "q": "Bus achanak chalne par hum peeche kyun girte hain?",
+          "options": [
+            "Gravity",
+            "Inertia",
+            "Friction",
+            "Momentum"
+          ],
+          "answer": 1,
+          "explanation": "Shareer ruke rehne ki halat badalna nahi chahta - inertia."
+        },
+        {
+          "q": "10 kg vastu, a=2 m/s², Force = ?",
+          "options": [
+            "5 N",
+            "12 N",
+            "20 N",
+            "100 N"
+          ],
+          "answer": 2,
+          "explanation": "F = ma = 10 x 2 = 20 N."
+        },
+        {
+          "q": "Rocket kis niyam par kaam karta hai?",
+          "options": [
+            "Pehla niyam",
+            "Dusra niyam",
+            "Teesra niyam",
+            "Gravity niyam"
+          ],
+          "answer": 2,
+          "explanation": "Gas neeche (action), rocket upar (reaction) - teesra niyam."
+        },
+        {
+          "q": "2 kg ball, v=10 m/s, momentum = ?",
+          "options": [
+            "5 kg m/s",
+            "20 kg m/s",
+            "12 kg m/s",
+            "0.2 kg m/s"
+          ],
+          "answer": 1,
+          "explanation": "p = mv = 2 x 10 = 20 kg m/s."
+        },
+        {
+          "q": "Ball u=20 m/s upar feki, g=10, zyada se zyada unchai?",
+          "options": [
+            "40 m",
+            "10 m",
+            "20 m",
+            "200 m"
+          ],
+          "answer": 2,
+          "explanation": "0 = 400 - 2x10xh, h = 20 m."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "13:00",
+      "subject": "English",
+      "topic": "Grammar: Tenses and Articles",
+      "videoTitle": "English Grammar Class 9th One Shot | Tenses and Articles | Maharashtra Board",
+      "videoUrl": "https://youtu.be/hk_h9iNcx0Y",
+      "questions": [
+        {
+          "q": "She ___ to school every day.",
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "gone"
+          ],
+          "answer": 1,
+          "explanation": "She ke saath simple present me verb + es aata hai: goes."
+        },
+        {
+          "q": "They ___ cricket at present.",
+          "options": [
+            "plays",
+            "played",
+            "are playing",
+            "has played"
+          ],
+          "answer": 2,
+          "explanation": "At present present continuous dikhata hai: are playing."
+        },
+        {
+          "q": "I have ___ my homework.",
+          "options": [
+            "finish",
+            "finished",
+            "finishes",
+            "finishing"
+          ],
+          "answer": 1,
+          "explanation": "Have ke baad V3 aata hai: finished."
+        },
+        {
+          "q": "The train had left before we ___.",
+          "options": [
+            "reach",
+            "reaches",
+            "reached",
+            "reaching"
+          ],
+          "answer": 2,
+          "explanation": "Baad wali past ghatna simple past me hoti hai: reached."
+        },
+        {
+          "q": "Everyone ___ present in the class.",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have"
+          ],
+          "answer": 1,
+          "explanation": "Everyone singular mana jata hai, isliye is."
+        },
+        {
+          "q": "He is ___ honest man.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": 1,
+          "explanation": "Honest me h silent hai, vowel sound se an aata hai."
+        },
+        {
+          "q": "___ Ganga is a holy river.",
+          "options": [
+            "A",
+            "An",
+            "The",
+            "No article"
+          ],
+          "answer": 2,
+          "explanation": "Nadiyon ke naam se pehle the lagta hai."
+        },
+        {
+          "q": "We play ___ cricket on Sunday.",
+          "options": [
+            "a",
+            "an",
+            "the",
+            "no article"
+          ],
+          "answer": 3,
+          "explanation": "Khel ke naam se pehle article nahi lagta."
+        },
+        {
+          "q": "Passive voice of 'Riya wrote a letter' is:",
+          "options": [
+            "A letter is written by Riya.",
+            "A letter was written by Riya.",
+            "A letter writes by Riya.",
+            "A letter has write by Riya."
+          ],
+          "answer": 1,
+          "explanation": "Past tense me was + V3: was written."
+        },
+        {
+          "q": "Mathematics ___ my favourite subject.",
+          "options": [
+            "are",
+            "were",
+            "is",
+            "have"
+          ],
+          "answer": 2,
+          "explanation": "Mathematics singular mana jata hai, isliye is."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "subject": "History / Geography",
+      "topic": "Maharashtra and India Basics",
+      "videoTitle": "History Geography Class 9th One Shot | Maharashtra Board",
+      "videoUrl": "https://youtu.be/rwL_Lr4ur1Q",
+      "questions": [
+        {
+          "q": "Maharashtra ki rajdhani kaun si hai?",
+          "options": [
+            "Pune",
+            "Nagpur",
+            "Mumbai",
+            "Nashik"
+          ],
+          "answer": 2,
+          "explanation": "Maharashtra ki rajdhani Mumbai hai."
+        },
+        {
+          "q": "Sahyadri ki sabse unchi choti kaun si hai?",
+          "options": [
+            "Torna",
+            "Kalsubai",
+            "Raigad",
+            "Sinhagad"
+          ],
+          "answer": 1,
+          "explanation": "Kalsubai (1646 m) Sahyadri ki sabse unchi choti hai."
+        },
+        {
+          "q": "Maharashtra ki sabse lambi nadi kaun si hai?",
+          "options": [
+            "Krishna",
+            "Bhima",
+            "Tapi",
+            "Godavari"
+          ],
+          "answer": 3,
+          "explanation": "Godavari sabse lambi hai, use Dakshin Ganga kehte hain."
+        },
+        {
+          "q": "Bhima nadi kis nadi ki sahayak hai?",
+          "options": [
+            "Godavari",
+            "Krishna",
+            "Tapi",
+            "Wardha"
+          ],
+          "answer": 1,
+          "explanation": "Bhima aage jaakar Krishna me milti hai."
+        },
+        {
+          "q": "Kapas ke liye sabse achhi mitti kaun si hai?",
+          "options": [
+            "Lal mitti",
+            "Kali regur mitti",
+            "Retili mitti",
+            "Laterite mitti"
+          ],
+          "answer": 1,
+          "explanation": "Kali mitti nami rokti hai, kapas ke liye best hai."
+        },
+        {
+          "q": "Shivaji Maharaj ka janm kahan hua tha?",
+          "options": [
+            "Raigad",
+            "Torna",
+            "Shivneri",
+            "Pratapgad"
+          ],
+          "answer": 2,
+          "explanation": "Janm 19 February 1630 ko Shivneri kile par hua."
+        },
+        {
+          "q": "Shivaji Maharaj ka rajyabhishek kab hua?",
+          "options": [
+            "6 June 1674",
+            "19 February 1630",
+            "3 April 1680",
+            "15 August 1947"
+          ],
+          "answer": 0,
+          "explanation": "Rajyabhishek 6 June 1674 ko Raigad par hua."
+        },
+        {
+          "q": "Bharat ka Samvidhan kab lagu hua?",
+          "options": [
+            "15 August 1947",
+            "26 November 1949",
+            "26 January 1950",
+            "2 October 1950"
+          ],
+          "answer": 2,
+          "explanation": "Samvidhan 26 January 1950 ko lagu hua."
+        },
+        {
+          "q": "Samvidhan ki masoda samiti ke adhyaksh kaun the?",
+          "options": [
+            "Jawaharlal Nehru",
+            "Dr. B. R. Ambedkar",
+            "Sardar Patel",
+            "Dr. Rajendra Prasad"
+          ],
+          "answer": 1,
+          "explanation": "Dr. B. R. Ambedkar masoda samiti ke adhyaksh the."
+        },
+        {
+          "q": "Nakshe me paimana 1 cm = 10 km hai. 3 cm doori ka matlab hai:",
+          "options": [
+            "3 km",
+            "13 km",
+            "30 km",
+            "300 km"
+          ],
+          "answer": 2,
+          "explanation": "3 x 10 = 30 km asal doori hogi."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "19:00",
+      "subject": "Marathi",
+      "topic": "Vyakaran: Naam, Sarvanaam, Visheshan",
+      "videoTitle": "Marathi Vyakaran Class 9th One Shot | Maharashtra Board",
+      "videoUrl": "https://youtu.be/qejf1qblv98",
+      "questions": [
+        {
+          "q": "यांपैकी सामान्य नाम कोणते?",
+          "options": [
+            "मुंबई",
+            "नदी",
+            "सचिन",
+            "गंगा"
+          ],
+          "answer": 1,
+          "explanation": "नदी हे एकाच जातीच्या सर्वांना लागू होते, म्हणून सामान्य नाम. बाकी विशेष नामे आहेत."
+        },
+        {
+          "q": "भाववाचक नाम कोणते?",
+          "options": [
+            "पुस्तक",
+            "धैर्य",
+            "मुलगा",
+            "शहर"
+          ],
+          "answer": 1,
+          "explanation": "धैर्य हा भाव/गुण आहे, तो पाहता येत नाही, फक्त अनुभवता येतो."
+        },
+        {
+          "q": "'ती शाळेत जाते.' यात 'ती' हा शब्द कोणता?",
+          "options": [
+            "नाम",
+            "विशेषण",
+            "सर्वनाम",
+            "क्रियापद"
+          ],
+          "answer": 2,
+          "explanation": "ती हा शब्द नामाऐवजी वापरला आहे, म्हणून सर्वनाम."
+        },
+        {
+          "q": "'लाल गुलाब' यात 'लाल' हे कोणते विशेषण?",
+          "options": [
+            "संख्यावाचक",
+            "गुणवाचक",
+            "परिमाणवाचक",
+            "सार्वनामिक"
+          ],
+          "answer": 1,
+          "explanation": "लाल हा रंग म्हणजे गुण सांगतो, म्हणून गुणवाचक विशेषण."
+        },
+        {
+          "q": "सकर्मक क्रियापदाचे वाक्य कोणते?",
+          "options": [
+            "मुलगा हसतो.",
+            "ती पत्र लिहिते.",
+            "बाळ झोपते.",
+            "पक्षी उडतो."
+          ],
+          "answer": 1,
+          "explanation": "काय लिहिते? पत्र — कर्म आहे, म्हणून सकर्मक."
+        },
+        {
+          "q": "'पुस्तक' चे अनेकवचन कोणते?",
+          "options": [
+            "पुस्तकं",
+            "पुस्तके",
+            "पुस्तकात",
+            "पुस्तकाला"
+          ],
+          "answer": 1,
+          "explanation": "पुस्तक–पुस्तके हे वचनाचे रूप आहे."
+        },
+        {
+          "q": "'घोडा' चे स्त्रीलिंग रूप कोणते?",
+          "options": [
+            "घोडी",
+            "घोडे",
+            "घोडीन",
+            "घोडा-घोडी"
+          ],
+          "answer": 0,
+          "explanation": "घोडा (पुल्लिंग) – घोडी (स्त्रीलिंग)."
+        },
+        {
+          "q": "'पाणी' चा समानार्थी शब्द कोणता?",
+          "options": [
+            "अग्नी",
+            "जल",
+            "वायू",
+            "माती"
+          ],
+          "answer": 1,
+          "explanation": "पाणी आणि जल यांचा अर्थ सारखा आहे."
+        },
+        {
+          "q": "'दिवस' चा विरुद्धार्थी शब्द कोणता?",
+          "options": [
+            "सकाळ",
+            "संध्याकाळ",
+            "रात्र",
+            "दुपार"
+          ],
+          "answer": 2,
+          "explanation": "दिवस × रात्र ही विरुद्धार्थी जोडी आहे."
+        },
+        {
+          "q": "नपुंसकलिंग शब्द कोणता?",
+          "options": [
+            "मुलगा",
+            "नदी",
+            "पुस्तक",
+            "सूर्य"
+          ],
+          "answer": 2,
+          "explanation": "ते पुस्तक म्हणतो, म्हणून नपुंसकलिंग."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:30",
+      "subject": "Hindi",
+      "topic": "Vyakaran: Sangya, Sarvanaam, Visheshan",
+      "videoTitle": "Hindi Vyakaran Class 9th One Shot | Maharashtra Board",
+      "videoUrl": "https://youtu.be/tj_exxrTmu0",
+      "questions": [
+        {
+          "q": "जातिवाचक संज्ञा कौन-सी है?",
+          "options": [
+            "राम",
+            "लड़का",
+            "दिल्ली",
+            "गंगा"
+          ],
+          "answer": 1,
+          "explanation": "लड़का पूरी जाति के लिए है, बाकी व्यक्तिवाचक हैं।"
+        },
+        {
+          "q": "भाववाचक संज्ञा कौन-सी है?",
+          "options": [
+            "पुस्तक",
+            "मिठास",
+            "शहर",
+            "लड़की"
+          ],
+          "answer": 1,
+          "explanation": "मिठास भाव/गुण है, देखा नहीं जा सकता।"
+        },
+        {
+          "q": "'वह विद्यालय गया।' इसमें 'वह' क्या है?",
+          "options": [
+            "संज्ञा",
+            "विशेषण",
+            "सर्वनाम",
+            "क्रिया"
+          ],
+          "answer": 2,
+          "explanation": "वह संज्ञा के स्थान पर आया है, इसलिए सर्वनाम।"
+        },
+        {
+          "q": "'काला कुत्ता' में 'काला' कौन-सा विशेषण है?",
+          "options": [
+            "संख्यावाचक",
+            "गुणवाचक",
+            "परिमाणवाचक",
+            "सार्वनामिक"
+          ],
+          "answer": 1,
+          "explanation": "काला रंग यानी गुण बताता है।"
+        },
+        {
+          "q": "'बच्चे खेल रहे हैं।' इसमें क्रिया कौन-सी है?",
+          "options": [
+            "बच्चे",
+            "खेल रहे हैं",
+            "रहे",
+            "हैं"
+          ],
+          "answer": 1,
+          "explanation": "खेल रहे हैं काम का होना बताता है।"
+        },
+        {
+          "q": "विद्या + आलय = विद्यालय, यह कौन-सी संधि है?",
+          "options": [
+            "गुण संधि",
+            "दीर्घ स्वर संधि",
+            "विसर्ग संधि",
+            "व्यंजन संधि"
+          ],
+          "answer": 1,
+          "explanation": "आ + आ = आ, इसलिए दीर्घ स्वर संधि।"
+        },
+        {
+          "q": "'सूरज' का पर्यायवाची शब्द कौन-सा है?",
+          "options": [
+            "शशि",
+            "भानु",
+            "जल",
+            "सदन"
+          ],
+          "answer": 1,
+          "explanation": "सूरज के पर्यायवाची भानु, रवि हैं।"
+        },
+        {
+          "q": "'सुख' का विलोम शब्द कौन-सा है?",
+          "options": [
+            "आनंद",
+            "दुख",
+            "शांति",
+            "प्रेम"
+          ],
+          "answer": 1,
+          "explanation": "सुख × दुख विलोम जोड़ी है।"
+        },
+        {
+          "q": "'आँखें दिखाना' मुहावरे का अर्थ है —",
+          "options": [
+            "देखना",
+            "गुस्सा करना/डराना",
+            "सोना",
+            "रोना"
+          ],
+          "answer": 1,
+          "explanation": "आँखें दिखाना = गुस्सा करना या डराना-धमकाना।"
+        },
+        {
+          "q": "'हिमालय' का संधि विच्छेद है —",
+          "options": [
+            "हिम + लय",
+            "हिम + आलय",
+            "हिमा + लय",
+            "हि + मालय"
+          ],
+          "answer": 1,
+          "explanation": "हिम + आलय = हिमालय (दीर्घ स्वर संधि)।"
+        }
+      ]
+    }
+  ]
+}
