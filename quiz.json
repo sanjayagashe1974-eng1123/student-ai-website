@@ -842,6 +842,846 @@
           "explanation": "हिम + आलय = हिमालय (दीर्घ स्वर संधि)।"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "10:00",
+      "subject": "Science",
+      "topic": "Chapter 1: Laws of Motion - Exercise",
+      "videoTitle": "Laws of Motion Exercise Marathon Class 9th | Science Chapter 1 | Maharashtra Board",
+      "videoUrl": "https://youtu.be/h4qWy1A-BEY",
+      "questions": [
+        {
+          "q": "u=5 m/s, a=2 m/s2, t=6 s ho to v kitna hai?",
+          "options": [
+            "11 m/s",
+            "17 m/s",
+            "30 m/s",
+            "7 m/s"
+          ],
+          "answer": 1,
+          "explanation": "v=u+at=5+2x6=17 m/s."
+        },
+        {
+          "q": "Rest se shuru, a=3 m/s2, t=4 s me distance kitna hai?",
+          "options": [
+            "12 m",
+            "24 m",
+            "48 m",
+            "6 m"
+          ],
+          "answer": 1,
+          "explanation": "s=1/2 x 3 x 16 = 24 m."
+        },
+        {
+          "q": "u=10, a=2, s=24 ho to v kitna hai?",
+          "options": [
+            "12 m/s",
+            "14 m/s",
+            "16 m/s",
+            "20 m/s"
+          ],
+          "answer": 1,
+          "explanation": "v2=100+96=196, v=14 m/s."
+        },
+        {
+          "q": "Gaadi 20 m/s se 50 m me ruki. Retardation kitna hai?",
+          "options": [
+            "2 m/s2",
+            "4 m/s2",
+            "5 m/s2",
+            "10 m/s2"
+          ],
+          "answer": 1,
+          "explanation": "0=400+100a, a=-4 m/s2."
+        },
+        {
+          "q": "m=5 kg, a=4 m/s2 ho to force kitna hai?",
+          "options": [
+            "9 N",
+            "20 N",
+            "1.25 N",
+            "40 N"
+          ],
+          "answer": 1,
+          "explanation": "F=ma=5x4=20 N."
+        },
+        {
+          "q": "50 kg ke student ka chand par weight kitna hai? (g=1.6)",
+          "options": [
+            "490 N",
+            "50 N",
+            "80 N",
+            "8 N"
+          ],
+          "answer": 2,
+          "explanation": "W=mg=50x1.6=80 N. Mass 50 kg hi rahega."
+        },
+        {
+          "q": "2 kg ball, speed 15 m/s. Momentum kitna hai?",
+          "options": [
+            "17",
+            "30 kg m/s",
+            "7.5",
+            "225"
+          ],
+          "answer": 1,
+          "explanation": "p=mv=2x15=30 kg m/s."
+        },
+        {
+          "q": "F=50 N, t=0.2 s ho to impulse kitna hai?",
+          "options": [
+            "250 N s",
+            "10 N s",
+            "50 N s",
+            "0.004 N s"
+          ],
+          "answer": 1,
+          "explanation": "Impulse=Ft=50x0.2=10 N s."
+        },
+        {
+          "q": "2 kg (6 m/s) + 3 kg (sthir) chipak gaye. Speed kitni hai?",
+          "options": [
+            "6 m/s",
+            "3 m/s",
+            "2.4 m/s",
+            "12 m/s"
+          ],
+          "answer": 2,
+          "explanation": "12/(2+3)=2.4 m/s."
+        },
+        {
+          "q": "v-t graph me slope kya deta hai?",
+          "options": [
+            "Distance",
+            "Acceleration",
+            "Force",
+            "Mass"
+          ],
+          "answer": 1,
+          "explanation": "Slope=acceleration, area=distance."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "07:00",
+      "subject": "Maths Algebra",
+      "topic": "Chapter 1: Sets - Exercise",
+      "videoTitle": "Sets Exercise Marathon Class 9th | Maths Algebra Chapter 1 | Maharashtra Board",
+      "videoUrl": "https://youtu.be/g1wc4sFSPHE",
+      "questions": [
+        {
+          "q": "20 se chhote 3 ke multiples ke set me kitne elements hain?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "20"
+          ],
+          "answer": 1,
+          "explanation": "3,6,9,12,15,18 = kul 6 elements."
+        },
+        {
+          "q": "A = {a,b,c,d} ke total subsets kitne hain?",
+          "options": [
+            "8",
+            "12",
+            "16",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "2 ki power 4 = 16 subsets."
+        },
+        {
+          "q": "B = {1,2,3} ke proper subsets kitne hain?",
+          "options": [
+            "8",
+            "7",
+            "6",
+            "3"
+          ],
+          "answer": 1,
+          "explanation": "Total 8 subsets, pura set chhodo to 7 proper."
+        },
+        {
+          "q": "U={1..10}, A={2,4,6,8,10} ho to A' kya hai?",
+          "options": [
+            "{2,4,6,8,10}",
+            "{1,3,5,7,9}",
+            "{0}",
+            "{1,2,3}"
+          ],
+          "answer": 1,
+          "explanation": "U ke wo elements jo A me nahi: odd numbers."
+        },
+        {
+          "q": "A={1,2,3,4}, B={3,4,5,6} ho to A-B kya hai?",
+          "options": [
+            "{3,4}",
+            "{5,6}",
+            "{1,2}",
+            "{1,2,5,6}"
+          ],
+          "answer": 2,
+          "explanation": "A ke wo elements jo B me nahi: 1 aur 2."
+        },
+        {
+          "q": "n(A)=18, n(B)=15, common=7 ho to n(A union B) kitna hai?",
+          "options": [
+            "33",
+            "26",
+            "40",
+            "11"
+          ],
+          "answer": 1,
+          "explanation": "18+15-7 = 26."
+        },
+        {
+          "q": "Class 40, cricket 25, football 20, dono 10. Koi khel nahi khelne wale kitne?",
+          "options": [
+            "10",
+            "15",
+            "5",
+            "0"
+          ],
+          "answer": 2,
+          "explanation": "Sirf cricket 15 + sirf football 10 + dono 10 = 35, bache 5."
+        },
+        {
+          "q": "Kaun sa set empty set hai?",
+          "options": [
+            "{0}",
+            "{x | x natural, x<1}",
+            "{1}",
+            "{2,4,6,...}"
+          ],
+          "answer": 1,
+          "explanation": "1 se chhota natural number nahi hota."
+        },
+        {
+          "q": "A={2,3,5} aur C={7,8,9} ka relation kya hai?",
+          "options": [
+            "Equal",
+            "Equivalent",
+            "Subset",
+            "Disjoint nahi"
+          ],
+          "answer": 1,
+          "explanation": "Elements alag par sankhya dono me 3, isliye equivalent."
+        },
+        {
+          "q": "n(U)=50, n(A union B)=38 ho to neither kitne hain?",
+          "options": [
+            "88",
+            "38",
+            "12",
+            "50"
+          ],
+          "answer": 2,
+          "explanation": "50-38 = 12."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "13:00",
+      "subject": "English",
+      "topic": "Grammar: Tenses and Articles - Exercise",
+      "videoTitle": "English Grammar Exercise Marathon Class 9th | Tenses and Articles | Maharashtra Board",
+      "videoUrl": "https://youtu.be/NWfOdZ8k794",
+      "questions": [
+        {
+          "q": "My father ___ in a bank.",
+          "options": [
+            "work",
+            "works",
+            "working",
+            "worked yesterday"
+          ],
+          "answer": 1,
+          "explanation": "Father ekvachan hai, simple present me works aata hai."
+        },
+        {
+          "q": "Look! The baby ___.",
+          "options": [
+            "cries",
+            "is crying",
+            "cry",
+            "has cry"
+          ],
+          "answer": 1,
+          "explanation": "Look abhi ho raha kaam dikhata hai: is crying."
+        },
+        {
+          "q": "She has ___ her lunch.",
+          "options": [
+            "eat",
+            "ate",
+            "eaten",
+            "eats"
+          ],
+          "answer": 2,
+          "explanation": "Has ke baad V3 aata hai: eaten."
+        },
+        {
+          "q": "They have lived here ___ 2020.",
+          "options": [
+            "for",
+            "since",
+            "from ago",
+            "by"
+          ],
+          "answer": 1,
+          "explanation": "Nishchit samay ke liye since aata hai."
+        },
+        {
+          "q": "While I ___, the phone rang.",
+          "options": [
+            "sleep",
+            "slept",
+            "was sleeping",
+            "am sleeping"
+          ],
+          "answer": 2,
+          "explanation": "Lamba kaam past continuous me: was sleeping."
+        },
+        {
+          "q": "Each student ___ a notebook.",
+          "options": [
+            "have",
+            "has",
+            "are",
+            "were"
+          ],
+          "answer": 1,
+          "explanation": "Each ekvachan mana jata hai: has."
+        },
+        {
+          "q": "He studies at ___ university.",
+          "options": [
+            "an",
+            "the only",
+            "a",
+            "no article"
+          ],
+          "answer": 2,
+          "explanation": "University ki shuruaat 'yu' awaaz se hoti hai: a university."
+        },
+        {
+          "q": "It took ___ hour to reach.",
+          "options": [
+            "a",
+            "an",
+            "the best",
+            "no article"
+          ],
+          "answer": 1,
+          "explanation": "Hour me h silent hai: an hour."
+        },
+        {
+          "q": "We speak ___ Marathi at home.",
+          "options": [
+            "the",
+            "a",
+            "an",
+            "no article"
+          ],
+          "answer": 3,
+          "explanation": "Bhasha ke naam se pehle article nahi lagta."
+        },
+        {
+          "q": "Passive of 'She will finish the work' is:",
+          "options": [
+            "The work is finished by her.",
+            "The work will be finished by her.",
+            "The work was finished by her.",
+            "The work finishes by her."
+          ],
+          "answer": 1,
+          "explanation": "Will ke baad be + V3: will be finished."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "17:00",
+      "subject": "History / Geography",
+      "topic": "Maharashtra and India - Exercise",
+      "videoTitle": "History Geography Exercise Marathon Class 9th | Maharashtra Board",
+      "videoUrl": "https://youtu.be/A_uaPfLCqOg",
+      "questions": [
+        {
+          "q": "Maharashtra ki rajdhani kaun si hai?",
+          "options": [
+            "Pune",
+            "Nagpur",
+            "Mumbai",
+            "Nashik"
+          ],
+          "answer": 2,
+          "explanation": "Maharashtra ki rajdhani Mumbai hai."
+        },
+        {
+          "q": "Sahyadri ki sabse unchi choti kaun si hai?",
+          "options": [
+            "Mahabaleshwar",
+            "Kalsubai",
+            "Torna",
+            "Raigad"
+          ],
+          "answer": 1,
+          "explanation": "Kalsubai Sahyadri ki sabse unchi choti hai, lagbhag 1646 meter."
+        },
+        {
+          "q": "Dakshin Ganga kis nadi ko kehte hain?",
+          "options": [
+            "Krishna",
+            "Bhima",
+            "Tapi",
+            "Godavari"
+          ],
+          "answer": 3,
+          "explanation": "Godavari ko Dakshin Ganga kaha jata hai."
+        },
+        {
+          "q": "Krishna nadi kahan se nikalti hai?",
+          "options": [
+            "Trimbakeshwar",
+            "Mahabaleshwar",
+            "Bhimashankar",
+            "Shivneri"
+          ],
+          "answer": 1,
+          "explanation": "Krishna nadi Mahabaleshwar se nikalti hai."
+        },
+        {
+          "q": "Kapas ke liye sabse achhi mitti kaun si hai?",
+          "options": [
+            "Lal laterite",
+            "Kali regur",
+            "Retili",
+            "Pahadi"
+          ],
+          "answer": 1,
+          "explanation": "Kali regur mitti nami rokhti hai, kapas ke liye best hai."
+        },
+        {
+          "q": "Shivaji Maharaj ka janm kahan hua tha?",
+          "options": [
+            "Raigad",
+            "Torna",
+            "Shivneri",
+            "Pratapgad"
+          ],
+          "answer": 2,
+          "explanation": "Janm 19 February 1630 ko Shivneri kile par hua tha."
+        },
+        {
+          "q": "Rajyabhishek kab hua tha?",
+          "options": [
+            "1646",
+            "6 June 1674",
+            "1680",
+            "1630"
+          ],
+          "answer": 1,
+          "explanation": "6 June 1674 ko Raigad par rajyabhishek hua tha."
+        },
+        {
+          "q": "Samvidhan kab lagu hua?",
+          "options": [
+            "15 August 1947",
+            "26 November 1949",
+            "26 January 1950",
+            "26 January 1947"
+          ],
+          "answer": 2,
+          "explanation": "Samvidhan 26 January 1950 ko lagu hua; apnaya 26 November 1949 ko gaya tha."
+        },
+        {
+          "q": "Maulik adhikar kin anuchhedon me diye gaye hain?",
+          "options": [
+            "Anuchhed 1-10",
+            "Anuchhed 12-35",
+            "Anuchhed 51A",
+            "Anuchhed 370"
+          ],
+          "answer": 1,
+          "explanation": "Maulik adhikar Anuchhed 12 se 35 me hain."
+        },
+        {
+          "q": "Paimana 1 cm = 10 km ho to 4 cm ki asli doori kitni hogi?",
+          "options": [
+            "4 km",
+            "14 km",
+            "40 km",
+            "400 km"
+          ],
+          "answer": 2,
+          "explanation": "4 x 10 = 40 km."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:00",
+      "subject": "Marathi",
+      "topic": "Vyakaran: Naam, Sarvanaam, Visheshan - Exercise",
+      "videoTitle": "Marathi Vyakaran Exercise Marathon Class 9th | Maharashtra Board",
+      "videoUrl": "https://youtu.be/IMMIa3z6ktY",
+      "questions": [
+        {
+          "q": "'हिमालय' हे कोणते नाम आहे?",
+          "options": [
+            "सामान्य नाम",
+            "विशेष नाम",
+            "भाववाचक नाम",
+            "सर्वनाम"
+          ],
+          "answer": 1,
+          "explanation": "हिमालय एकाच विशिष्ट पर्वताचे नाव आहे, म्हणून विशेष नाम."
+        },
+        {
+          "q": "'गोड' पासून भाववाचक नाम कोणते?",
+          "options": [
+            "गोडसर",
+            "गोडवा",
+            "गोडच",
+            "गोडाला"
+          ],
+          "answer": 1,
+          "explanation": "गोड → गोडवा हे भाववाचक नाम आहे."
+        },
+        {
+          "q": "'मित्र' पासून भाववाचक नाम कोणते?",
+          "options": [
+            "मित्रच",
+            "मैत्री",
+            "मित्राला",
+            "मित्राने"
+          ],
+          "answer": 1,
+          "explanation": "मित्र → मैत्री हे भाववाचक नाम आहे."
+        },
+        {
+          "q": "'रमेश आला. तो वाचतो.' यात 'तो' काय आहे?",
+          "options": [
+            "विशेषण",
+            "नाम",
+            "पुरुषवाचक सर्वनाम",
+            "क्रियापद"
+          ],
+          "answer": 2,
+          "explanation": "तो हा शब्द रमेश या नामाऐवजी आला आहे."
+        },
+        {
+          "q": "'ती हुशार मुलगी' यात 'ती' काय आहे?",
+          "options": [
+            "केवल सर्वनाम",
+            "सार्वनामिक विशेषण",
+            "भाववाचक नाम",
+            "क्रियापद"
+          ],
+          "answer": 1,
+          "explanation": "ती नामाआधी येऊन कोणती मुलगी हे दाखवते, म्हणून सार्वनामिक विशेषण."
+        },
+        {
+          "q": "'पाच विद्यार्थी' यात 'पाच' कोणते विशेषण?",
+          "options": [
+            "गुणवाचक",
+            "परिमाणवाचक",
+            "संख्यावाचक",
+            "सार्वनामिक"
+          ],
+          "answer": 2,
+          "explanation": "पाच ही निश्चित संख्या आहे, म्हणून संख्यावाचक."
+        },
+        {
+          "q": "'थोडे पाणी' यात 'थोडे' कोणते विशेषण?",
+          "options": [
+            "संख्यावाचक",
+            "परिमाणवाचक",
+            "गुणवाचक",
+            "प्रश्नार्थक"
+          ],
+          "answer": 1,
+          "explanation": "पाण्याचे प्रमाण अंदाजे सांगितले आहे, म्हणून परिमाणवाचक."
+        },
+        {
+          "q": "'पुस्तक टेबलावर आहे.' चे अनेकवचन कोणते?",
+          "options": [
+            "पुस्तके टेबलावर आहे.",
+            "पुस्तके टेबलावर आहेत.",
+            "पुस्तक टेबलावर आहेत.",
+            "पुस्तकात टेबलावर आहे."
+          ],
+          "answer": 1,
+          "explanation": "नाम आणि क्रियापद दोन्ही अनेकवचनात बदलतात."
+        },
+        {
+          "q": "बरोबर वाक्य कोणते?",
+          "options": [
+            "दोन मुलगा आले.",
+            "ती पुस्तक वाचतो.",
+            "दोन मुलगे आले.",
+            "मी जातो आहे."
+          ],
+          "answer": 2,
+          "explanation": "दोन नंतर अनेकवचन मुलगे येते."
+        },
+        {
+          "q": "'धैर्य' हे कोणते नाम आहे?",
+          "options": [
+            "विशेष नाम",
+            "सामान्य नाम",
+            "भाववाचक नाम",
+            "दर्शक सर्वनाम"
+          ],
+          "answer": 2,
+          "explanation": "धैर्य हा भाव आहे, दिसत नाही, म्हणून भाववाचक नाम."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "time": "20:30",
+      "subject": "Hindi",
+      "topic": "Vyakaran: Sangya, Sarvanaam, Visheshan - Exercise",
+      "videoTitle": "Hindi Vyakaran Exercise Marathon Class 9th | Maharashtra Board",
+      "videoUrl": "https://youtu.be/ita6oWvJeUM",
+      "questions": [
+        {
+          "q": "'हिमालय' कौन-सी संज्ञा है?",
+          "options": [
+            "जातिवाचक",
+            "व्यक्तिवाचक",
+            "भाववाचक",
+            "सर्वनाम"
+          ],
+          "answer": 1,
+          "explanation": "हिमालय एक ही विशेष पर्वत का नाम है, इसलिए व्यक्तिवाचक।"
+        },
+        {
+          "q": "'मीठा' से भाववाचक संज्ञा कौन-सी है?",
+          "options": [
+            "मीठा ही",
+            "मिठास",
+            "मीठे",
+            "मीठे को"
+          ],
+          "answer": 1,
+          "explanation": "मीठा → मिठास भाववाचक संज्ञा है।"
+        },
+        {
+          "q": "'मित्र' से भाववाचक संज्ञा कौन-सी है?",
+          "options": [
+            "मित्रता",
+            "मित्र ही",
+            "मित्रों",
+            "मित्र को"
+          ],
+          "answer": 0,
+          "explanation": "मित्र → मित्रता भाववाचक संज्ञा है।"
+        },
+        {
+          "q": "'रमेश आया। वह पढ़ता है।' इसमें 'वह' क्या है?",
+          "options": [
+            "विशेषण",
+            "संज्ञा",
+            "पुरुषवाचक सर्वनाम",
+            "क्रिया"
+          ],
+          "answer": 2,
+          "explanation": "वह रमेश संज्ञा के स्थान पर आया है।"
+        },
+        {
+          "q": "'वह होशियार लड़की' में 'वह' क्या है?",
+          "options": [
+            "केवल सर्वनाम",
+            "सार्वनामिक विशेषण",
+            "भाववाचक संज्ञा",
+            "क्रिया"
+          ],
+          "answer": 1,
+          "explanation": "वह संज्ञा से पहले आकर कौन-सी लड़की बताता है, इसलिए सार्वनामिक विशेषण।"
+        },
+        {
+          "q": "'पाँच विद्यार्थी' में 'पाँच' कौन-सा विशेषण है?",
+          "options": [
+            "गुणवाचक",
+            "परिमाणवाचक",
+            "संख्यावाचक",
+            "सार्वनामिक"
+          ],
+          "answer": 2,
+          "explanation": "पाँच निश्चित संख्या है, इसलिए संख्यावाचक।"
+        },
+        {
+          "q": "'थोड़ा पानी' में 'थोड़ा' कौन-सा विशेषण है?",
+          "options": [
+            "संख्यावाचक",
+            "परिमाणवाचक",
+            "गुणवाचक",
+            "प्रश्नवाचक"
+          ],
+          "answer": 1,
+          "explanation": "पानी की मात्रा अनुमान से बताई गई है, इसलिए परिमाणवाचक।"
+        },
+        {
+          "q": "'पुस्तक मेज़ पर है।' का बहुवचन कौन-सा है?",
+          "options": [
+            "पुस्तकें मेज़ पर है।",
+            "पुस्तकें मेज़ पर हैं।",
+            "पुस्तक मेज़ पर हैं।",
+            "पुस्तकों मेज़ पर है।"
+          ],
+          "answer": 1,
+          "explanation": "संज्ञा और क्रिया दोनों बहुवचन में बदलते हैं।"
+        },
+        {
+          "q": "सही वाक्य कौन-सा है?",
+          "options": [
+            "दो लड़का आए।",
+            "वह लड़की पढ़ता है।",
+            "दो लड़के आए।",
+            "मैं जाता हूँ है।"
+          ],
+          "answer": 2,
+          "explanation": "दो के बाद बहुवचन लड़के आता है।"
+        },
+        {
+          "q": "'मिठास' कौन-सी संज्ञा है?",
+          "options": [
+            "व्यक्तिवाचक",
+            "जातिवाचक",
+            "भाववाचक",
+            "समूहवाचक"
+          ],
+          "answer": 2,
+          "explanation": "मिठास भाव या गुण है, दिखाई नहीं देती, इसलिए भाववाचक।"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "time": "04:00",
+      "subject": "Maths Algebra",
+      "topic": "Chapter 2: Real Numbers",
+      "videoTitle": "Real Numbers Class 9th One Shot | Maths Algebra Chapter 2 | Maharashtra Board",
+      "videoUrl": "https://youtu.be/MG7RY6pk7zU",
+      "questions": [
+        {
+          "q": "कौन-सी संख्या अपरिमेय है?",
+          "options": [
+            "√4",
+            "22/7",
+            "√5",
+            "0.75"
+          ],
+          "answer": 2,
+          "explanation": "√5 को p/q रूप में नहीं लिखा जा सकता। √4=2 और 22/7 परिमेय हैं।"
+        },
+        {
+          "q": "0.333... (3 आवर्ती) कौन-सी संख्या है?",
+          "options": [
+            "अपरिमेय",
+            "परिमेय",
+            "पूर्णांक",
+            "करणी"
+          ],
+          "answer": 1,
+          "explanation": "असांत आवर्ती दशमलव परिमेय संख्या का होता है, 0.333... = 1/3।"
+        },
+        {
+          "q": "√50 का सरल रूप कौन-सा है?",
+          "options": [
+            "25√2",
+            "5√2",
+            "2√5",
+            "10√5"
+          ],
+          "answer": 1,
+          "explanation": "√50 = √(25×2) = 5√2।"
+        },
+        {
+          "q": "√18 + √8 = ?",
+          "options": [
+            "√26",
+            "5√2",
+            "2√13",
+            "6√2"
+          ],
+          "answer": 1,
+          "explanation": "√18=3√2 और √8=2√2, योग = 5√2।"
+        },
+        {
+          "q": "√12 × √3 = ?",
+          "options": [
+            "√15",
+            "36",
+            "6",
+            "3√2"
+          ],
+          "answer": 2,
+          "explanation": "√12 × √3 = √36 = 6।"
+        },
+        {
+          "q": "5/√7 के हर का परिमेयकरण करने पर क्या मिलेगा?",
+          "options": [
+            "5√7/7",
+            "√7/5",
+            "5/7",
+            "7√5/5"
+          ],
+          "answer": 0,
+          "explanation": "अंश-हर को √7 से गुणा करने पर 5√7/7 मिलता है।"
+        },
+        {
+          "q": "1/(3+√2) का परिमेयकरण किया रूप कौन-सा है?",
+          "options": [
+            "(3+√2)/7",
+            "(3−√2)/7",
+            "(3−√2)/11",
+            "1/7"
+          ],
+          "answer": 1,
+          "explanation": "संयुग्मी (3−√2) से गुणा करने पर हर 9−2=7 होता है।"
+        },
+        {
+          "q": "कौन-सा कथन सही है?",
+          "options": [
+            "22/7 = π",
+            "√2 + √3 = √5",
+            "0 परिमेय संख्या है",
+            "√9 अपरिमेय है"
+          ],
+          "answer": 2,
+          "explanation": "0 = 0/1, इसलिए परिमेय है। 22/7 केवल π का सन्निकट मान है।"
+        },
+        {
+          "q": "√27 + √12 = ?",
+          "options": [
+            "√39",
+            "5√3",
+            "3√13",
+            "6√3"
+          ],
+          "answer": 1,
+          "explanation": "√27=3√3 और √12=2√3, योग = 5√3।"
+        },
+        {
+          "q": "(√3+√2)(√3−√2) = ?",
+          "options": [
+            "5",
+            "√6",
+            "1",
+            "3"
+          ],
+          "answer": 2,
+          "explanation": "a²−b² सर्वसमिका से 3−2 = 1।"
+        }
+      ]
     }
   ]
 }
